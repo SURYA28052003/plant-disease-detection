@@ -1,0 +1,14 @@
+# Dataset (download from Kaggle instead)
+PlantVillage/
+plantvillage/
+plantdisease.zip
+
+# Kaggle credentials: never commit these
+kaggle.json
+
+# Trained models
+*.keras
+*.h5
+
+.ipynb_checkpoints/
+__pycache__/

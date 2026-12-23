@@ -1,0 +1,5 @@
+Model,Train Accuracy,Validation Accuracy,Train Loss,Validation Loss,Training Time (s),Total Parameters
+EfficientNetB0,0.9728,0.9772,0.0827,0.0707,389.4,4713138
+ResNet50,0.9977,0.9738,0.0095,0.0860,729.9,24644495
+VGG16,0.6333,0.8295,1.0819,0.6257,1143.5,21141327
+CNN (from scratch),0.8721,0.6470,0.3972,1.3695,427.1,22248527
